@@ -268,4 +268,4 @@ with gr.Blocks(title="AI Diabetic Retinopathy Screening & Reporting") as demo:
 if __name__ == "__main__":
     # Listen on 0.0.0.0 so it is accessible seamlessly from the Windows host
     print("[App] Launching Gradio Web Server on http://0.0.0.0:7860 ...")
-    demo.launch(server_name="0.0.0.0", server_port=7860, share=False)
+    demo.launch(server_name="0.0.0.0", server_port=7860, share=True)
