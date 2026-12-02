@@ -1,0 +1,41 @@
+# Screening Protocols, Referral Thresholds, and Follow-Up Timelines
+
+Evidence-based clinical guidelines from the American Academy of Ophthalmology (AAO) Preferred Practice Patterns (PPP) and the American Diabetes Association (ADA) dictate structured screening and referral intervals for diabetic retinopathy.
+
+## Fundamental Screening Principles
+- Initial Screening:
+  - Type 1 Diabetes Mellitus: Comprehensive dilated eye examination within 5 years of diabetes diagnosis, and annually thereafter.
+  - Type 2 Diabetes Mellitus: Comprehensive dilated eye examination immediately at the time of diabetes diagnosis, and annually thereafter, because subclinical retinopathy is already present in approximately 20% of patients at diagnosis.
+  - Pregnancy in Diabetic Women: Comprehensive dilated ophthalmic evaluation in the first trimester, with strict follow-up every trimester or as clinically indicated, due to heightened risk of rapid retinopathy progression.
+
+## Risk Categorization and Referral Thresholds
+The primary objective of automated AI screening is distinguishing non-referable from referable diabetic retinopathy:
+
+1. Non-Referable Diabetic Retinopathy:
+   - Includes Grade 0 (No DR) and Grade 1 (Mild NPDR without macular involvement).
+   - Follow-up Protocol: Repeat annual screening photography (12-month interval). Reinforce strict systemic glycemic, hypertensive, and lipid control.
+
+2. Referable Diabetic Retinopathy:
+   - Includes Grade 2 (Moderate NPDR), Grade 3 (Severe NPDR), Grade 4 (Proliferative DR), or any stage exhibiting diabetic macular edema (DME).
+   - Requires formal referral to an eye care specialist (optometrist or ophthalmologist/retina specialist) for biomicroscopy, optical coherence tomography (OCT), and therapeutic evaluation.
+
+## Grade-Specific Clinical Action Timelines
+- Grade 0 (No DR):
+  - Referral Requirement: Routine follow-up.
+  - Recommended Action: Schedule routine screening examination in 12 months. Continue primary care metabolic optimization.
+
+- Grade 1 (Mild NPDR):
+  - Referral Requirement: Non-urgent.
+  - Recommended Action: Follow-up dilated fundus evaluation in 6 to 12 months. Educate patient on early visual warning signs (floaters, distortion).
+
+- Grade 2 (Moderate NPDR):
+  - Referral Requirement: Routine ophthalmic referral.
+  - Recommended Action: Comprehensive retinal evaluation by an ophthalmologist within 2 to 3 months. High-resolution macular OCT recommended to rule out subclinical macular thickening.
+
+- Grade 3 (Severe NPDR):
+  - Referral Requirement: Urgent ophthalmic referral.
+  - Recommended Action: Retina specialist evaluation within 2 to 4 weeks. High risk of conversion to proliferative disease. Consider early intervention (anti-VEGF or focal panretinal photocoagulation).
+
+- Grade 4 (Proliferative DR):
+  - Referral Requirement: Immediate / Emergency referral.
+  - Recommended Action: In-person retina specialist evaluation within 24 to 48 hours for immediate panretinal photocoagulation (PRP) or intravitreal anti-VEGF therapy to prevent tractional retinal detachment and permanent vision loss.

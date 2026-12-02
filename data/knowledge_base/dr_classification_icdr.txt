@@ -1,0 +1,35 @@
+# International Clinical Diabetic Retinopathy (ICDR) Disease Severity Scale
+
+Diabetic retinopathy (DR) is staged according to the International Clinical Diabetic Retinopathy (ICDR) Disease Severity Scale, which standardizes severity into five distinct clinical grades based on ophthalmoscopic findings.
+
+## Grade 0: No Apparent Diabetic Retinopathy (No DR)
+- Clinical Definition: Complete absence of retinal vascular abnormalities attributable to diabetes mellitus.
+- Observable Findings: Normal retinal background, healthy macula and optic disc, absence of microaneurysms, hemorrhages, exudates, or abnormal vascular caliber.
+- Clinical Significance: Represents a healthy retinal examination in a diabetic patient, confirming that microvascular damage has not yet manifested on fundus examination.
+
+## Grade 1: Mild Non-Proliferative Diabetic Retinopathy (Mild NPDR)
+- Clinical Definition: Presence of microaneurysms only.
+- Observable Findings: Tiny, round, red outpouchings from retinal capillary walls (microaneurysms), appearing as isolated punctate red spots on fundus imaging, typically in the temporal macular region. No other diabetic retinal lesions are present.
+- Clinical Significance: Earliest clinically observable stage of diabetic retinopathy. Indicates localized capillary pericyte loss and basement membrane thickening, but minimal immediate threat to vision.
+
+## Grade 2: Moderate Non-Proliferative Diabetic Retinopathy (Moderate NPDR)
+- Clinical Definition: More than just microaneurysms, but less than severe non-proliferative diabetic retinopathy.
+- Observable Findings: Multiple retinal microaneurysms, intraretinal dot and blot hemorrhages across one to three quadrants, hard exudates (lipid deposits forming rings or clumps around leaking vessels), and cotton wool spots (nerve fiber layer micro-infarcts reflecting arteriolar precapillary occlusion).
+- Clinical Significance: Denotes progressive microvascular breakdown, localized ischemia, and capillary leakage. Requires vigilant monitoring as disease progression risk increases significantly.
+
+## Grade 3: Severe Non-Proliferative Diabetic Retinopathy (Severe NPDR)
+- Clinical Definition: Advanced non-proliferative retinopathy characterized by widespread capillary non-perfusion and ischemia, meeting any single criterion of the validated "4-2-1 Rule", with no definite signs of proliferative retinopathy.
+- The 4-2-1 Diagnostic Rule:
+  1. Severe intraretinal hemorrhages and microaneurysms in all four quadrants.
+  2. Definite venous beading (caliber fluctuations resembling sausage links) in two or more quadrants.
+  3. Prominent intraretinal microvascular abnormalities (IRMA - tortuous shunt vessels between arterioles and venules) in at least one quadrant.
+- Clinical Significance: High risk of rapid progression to proliferative diabetic retinopathy (50% risk within 1 year without intervention). Represents severe retinal hypoxia.
+
+## Grade 4: Proliferative Diabetic Retinopathy (PDR)
+- Clinical Definition: Neovascularization of the retina or optic disc, or pre-retinal/vitreous hemorrhage secondary to angiogenic stimulation from extensive retinal capillary non-perfusion.
+- Observable Findings:
+  - Neovascularization of the disc (NVD): Fragile, abnormal new vessels on or within one disc diameter of the optic nerve head.
+  - Neovascularization elsewhere (NVE): Fragile new vessels along vascular arcades or peripheral retina.
+  - Pre-retinal (subhyaloid) hemorrhage or vitreous hemorrhage.
+  - Fibrovascular proliferation that may contract, leading to tractional retinal detachment or neovascular glaucoma.
+- Clinical Significance: Medical emergency in ophthalmology with imminent risk of severe, irreversible visual loss if panretinal photocoagulation (PRP) or anti-VEGF therapy is delayed.

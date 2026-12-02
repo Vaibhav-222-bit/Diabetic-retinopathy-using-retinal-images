@@ -1,0 +1,33 @@
+# Systemic Risk Factors, Therapeutic Interventions, and Clinical Management
+
+Diabetic retinopathy management requires tight coordination between endocrinology/primary care (systemic optimization) and ophthalmology (retinal therapeutics).
+
+## Primary Systemic Modifiable Risk Factors
+1. Chronic Glycemia (Hemoglobin A1c):
+   - Pathophysiology: Hyperglycemia induces sorbitol accumulation through the polyol pathway, promotes advanced glycation end-products (AGEs), activates protein kinase C (PKC), and elevates oxidative stress, causing endothelial injury and pericyte apoptosis.
+   - Clinical Target: Maintain HbA1c < 7.0% (individualized according to hypoglycemia risk). Every 1% reduction in HbA1c lowers microvascular complication risk by up to 35-40%.
+
+2. Arterial Hypertension:
+   - Pathophysiology: Systemic hypertension increases retinal capillary shear stress and accelerates blood-retinal barrier disruption.
+   - Clinical Target: Blood pressure < 130/80 mmHg. Strict control slows retinopathy progression and reduces macular edema incidence.
+
+3. Serum Lipid Dyslipidemia:
+   - Pathophysiology: Elevated serum LDL and triglycerides correlate with increased retinal hard exudate deposition and accelerated lipid extravasation into the macular stroma.
+   - Clinical Target: Manage with statin therapy according to cardiovascular guidelines.
+
+4. Nephropathy and Anemia:
+   - Diabetic kidney disease causes fluid retention, hypertension, and erythropoietin deficiency; concurrent anemia worsens tissue hypoxia in an already ischemic retina.
+
+## Ophthalmic Therapeutic Interventions
+1. Anti-Vascular Endothelial Growth Factor (Anti-VEGF) Therapy:
+   - Agents: Aflibercept (Eylea), Ranibizumab (Lucentis), Bevacizumab (Avastin), Faricimab (Vabysmo).
+   - Indications: First-line pharmacotherapy for center-involved diabetic macular edema (DME) and effective for proliferative diabetic retinopathy.
+   - Mechanism: Binds extracellular VEGF-A isoforms to inhibit abnormal angiogenesis, restore tight junction integrity, and resolve intraretinal and subretinal fluid.
+
+2. Laser Photocoagulation:
+   - Panretinal Photocoagulation (PRP): Widespread scatter laser burns applied across peripheral ischemic retina to reduce oxygen demand and downregulate intraocular VEGF synthesis, leading to regression of disc and peripheral neovascularization.
+   - Focal / Grid Laser: Applied directly to leaking microaneurysms or areas of diffuse leakage in non-center-involved DME.
+
+3. Pars Plana Vitrectomy (PPV):
+   - Indications: Non-clearing dense vitreous hemorrhage persisting beyond 1 to 3 months, tractional retinal detachment involving or threatening the macula, combined rhegmatogenous-tractional retinal detachment, or dense pre-macular subhyaloid hemorrhage.
+   - Objective: Clears visual axis opacities, relieves vitreoretinal mechanical traction, and allows endophotocoagulation.

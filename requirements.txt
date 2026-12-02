@@ -1,0 +1,12 @@
+numpy
+pandas
+Pillow
+torch
+torchvision
+timm
+scikit-learn
+opencv-python
+gradio
+faiss-cpu
+sentence-transformers
+reportlab

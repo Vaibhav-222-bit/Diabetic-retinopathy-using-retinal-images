@@ -1,0 +1,321 @@
+[
+  {
+    "model": "RMT-T",
+    "status": "Deployed",
+    "initialization": "Trained",
+    "source": "checkpoints/rmt_t_augmented_best.pth",
+    "holdout_size": 733,
+    "best_epoch": 31,
+    "accuracy": 0.8203274215552524,
+    "macro_f1": 0.5402249728935087,
+    "quadratic_weighted_kappa": 0.7562419257369577,
+    "any_dr_sensitivity": 0.9650537634408602,
+    "any_dr_specificity": 0.9307479224376731,
+    "referable_sensitivity": 0.9463087248322147,
+    "referable_specificity": 0.8367816091954023,
+    "disease_sensitivity": 0.4674497868141936,
+    "No_DR_recall": 0.9473684210526315,
+    "No_DR_precision": 0.95,
+    "Mild_recall": 0.40540540540540543,
+    "Mild_precision": 0.45454545454545453,
+    "Moderate_recall": 0.57,
+    "Moderate_precision": 0.7080745341614907,
+    "Severe_recall": 0.5384615384615384,
+    "Severe_precision": 0.28378378378378377,
+    "Proliferate_DR_recall": 0.3559322033898305,
+    "Proliferate_DR_precision": 0.2916666666666667,
+    "confusion_matrix": [
+      [
+        342,
+        10,
+        2,
+        3,
+        4
+      ],
+      [
+        11,
+        30,
+        15,
+        6,
+        12
+      ],
+      [
+        6,
+        17,
+        114,
+        33,
+        30
+      ],
+      [
+        1,
+        0,
+        12,
+        21,
+        5
+      ],
+      [
+        0,
+        9,
+        18,
+        11,
+        21
+      ]
+    ]
+  },
+  {
+    "model": "RMT-B",
+    "status": "Comparison only",
+    "initialization": "Trained",
+    "source": "checkpoints/rmt_b_augmented_best.pth",
+    "holdout_size": 733,
+    "best_epoch": 23,
+    "accuracy": 0.8375989085948158,
+    "balanced_accuracy": 0.7482442341831515,
+    "macro_f1": 0.538336435430011,
+    "quadratic_weighted_kappa": 0.7375093907194548,
+    "any_dr_sensitivity": 0.9596774193548387,
+    "any_dr_specificity": 0.9224376731301939,
+    "referable_sensitivity": 0.9295302013422819,
+    "referable_specificity": 0.871264367816092,
+    "disease_sensitivity": 0.4477706666901582,
+    "No_DR_recall": 0.9501385041551247,
+    "No_DR_precision": 0.9371584699453552,
+    "Mild_recall": 0.4594594594594595,
+    "Mild_precision": 0.4722222222222222,
+    "Moderate_recall": 0.565,
+    "Moderate_precision": 0.6975308641975309,
+    "Severe_recall": 0.46153846153846156,
+    "Severe_precision": 0.36,
+    "Proliferate_DR_recall": 0.3050847457627119,
+    "Proliferate_DR_precision": 0.21686746987951808,
+    "confusion_matrix": [
+      [
+        343,
+        10,
+        5,
+        1,
+        2
+      ],
+      [
+        10,
+        34,
+        15,
+        6,
+        9
+      ],
+      [
+        9,
+        16,
+        113,
+        18,
+        44
+      ],
+      [
+        3,
+        1,
+        7,
+        18,
+        10
+      ],
+      [
+        1,
+        11,
+        22,
+        7,
+        18
+      ]
+    ]
+  },
+  {
+    "model": "EfficientNet-B0",
+    "status": "Comparison only",
+    "initialization": "Pretrained transfer learning",
+    "source": "outputs/efficientnet_b0_augmented_evaluation.json",
+    "holdout_size": 733,
+    "best_epoch": null,
+    "accuracy": 0.8403819918144612,
+    "balanced_accuracy": 0.6906689203261343,
+    "macro_f1": 0.6974497483388363,
+    "quadratic_weighted_kappa": 0.8903175606329735,
+    "any_dr_sensitivity": 0.9516129032258065,
+    "any_dr_specificity": 0.9833795013850416,
+    "referable_sensitivity": 0.9530201342281879,
+    "referable_specificity": 0.9287356321839081,
+    "disease_sensitivity": null,
+    "No_DR_recall": 0.9722991689750693,
+    "No_DR_precision": 0.9696132596685083,
+    "Mild_recall": 0.6486486486486487,
+    "Mild_precision": 0.6486486486486487,
+    "Moderate_recall": 0.845,
+    "Moderate_precision": 0.7934272300469484,
+    "Severe_recall": 0.5128205128205128,
+    "Severe_precision": 0.4166666666666667,
+    "Proliferate_DR_recall": 0.4745762711864407,
+    "Proliferate_DR_precision": 0.7777777777777778,
+    "confusion_matrix": [
+      [
+        351,
+        8,
+        1,
+        1,
+        0
+      ],
+      [
+        9,
+        48,
+        15,
+        2,
+        0
+      ],
+      [
+        2,
+        10,
+        169,
+        17,
+        2
+      ],
+      [
+        0,
+        0,
+        13,
+        20,
+        6
+      ],
+      [
+        0,
+        8,
+        15,
+        8,
+        28
+      ]
+    ]
+  },
+  {
+    "model": "ResNet-18 + FCH/GLCM/LBP + FFNN",
+    "status": "Comparison only",
+    "initialization": "Pretrained ResNet-18 + trained feature head",
+    "source": "checkpoints/resnet18_fch_glcm_lbp_best.pth",
+    "holdout_size": 733,
+    "best_epoch": null,
+    "accuracy": 0.7071759890859482,
+    "balanced_accuracy": 0.6396417185441082,
+    "macro_f1": 0.6320304962106852,
+    "quadratic_weighted_kappa": 0.8491006797017316,
+    "any_dr_sensitivity": null,
+    "any_dr_specificity": null,
+    "referable_sensitivity": null,
+    "referable_specificity": null,
+    "disease_sensitivity": null,
+    "No_DR_recall": 0.955679,
+    "No_DR_precision": null,
+    "Mild_recall": 0.621622,
+    "Mild_precision": null,
+    "Moderate_recall": 0.71,
+    "Moderate_precision": null,
+    "Severe_recall": 0.487179,
+    "Severe_precision": null,
+    "Proliferate_DR_recall": 0.423729,
+    "Proliferate_DR_precision": null,
+    "confusion_matrix": [
+      [
+        345,
+        12,
+        3,
+        1,
+        0
+      ],
+      [
+        7,
+        46,
+        18,
+        0,
+        3
+      ],
+      [
+        5,
+        20,
+        142,
+        25,
+        8
+      ],
+      [
+        0,
+        2,
+        13,
+        19,
+        5
+      ],
+      [
+        0,
+        8,
+        17,
+        9,
+        25
+      ]
+    ]
+  },
+  {
+    "model": "Swin-Tiny",
+    "status": "Comparison only",
+    "initialization": "From scratch",
+    "source": "checkpoints/swin_t_augmented_best.pth",
+    "holdout_size": 733,
+    "best_epoch": 19,
+    "accuracy": 0.6493860845839018,
+    "balanced_accuracy": 0.34934072022160667,
+    "macro_f1": 0.2928028808562226,
+    "quadratic_weighted_kappa": 0.6220446714358175,
+    "any_dr_sensitivity": null,
+    "any_dr_specificity": null,
+    "referable_sensitivity": null,
+    "referable_specificity": null,
+    "disease_sensitivity": null,
+    "No_DR_recall": 0.786704,
+    "No_DR_precision": null,
+    "Mild_recall": 0.0,
+    "Mild_precision": null,
+    "Moderate_recall": 0.96,
+    "Moderate_precision": null,
+    "Severe_recall": 0.0,
+    "Severe_precision": null,
+    "Proliferate_DR_recall": 0.0,
+    "Proliferate_DR_precision": null,
+    "confusion_matrix": [
+      [
+        284,
+        0,
+        77,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        64,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        192,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        39,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        55,
+        0,
+        0
+      ]
+    ]
+  }
+]

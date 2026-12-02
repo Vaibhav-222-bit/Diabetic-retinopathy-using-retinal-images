@@ -1,0 +1,38 @@
+# Diabetic Retinopathy: Pathological Retinal Lesions and Fundus Biomarkers
+
+Fundus photograph evaluation in diabetic retinopathy relies on identifying characteristic microvascular lesions and neuroretinal signs that correspond to progressive vascular leakage and capillary non-perfusion.
+
+## 1. Retinal Microaneurysms
+- Appearance: Small, round, circumscribed red dots (15 to 60 micrometers in diameter) with smooth margins, predominantly located in the inner nuclear and outer plexiform layers.
+- Pathophysiology: Focal sacculated dilatations of weakened capillary walls resulting from the selective apoptosis and loss of vascular pericytes. Pericyte loss removes structural restraint, causing focal endothelial outpouches.
+- Clinical Importance: Hallmark diagnostic lesion of non-proliferative diabetic retinopathy. Increased turnover and proliferation of microaneurysms serve as a validated predictive biomarker for disease acceleration.
+
+## 2. Intraretinal Hemorrhages
+- Dot and Blot Hemorrhages:
+  - Appearance: Discrete, darker red, rounded spots located in the deeper, vertically oriented inner nuclear and outer plexiform layers.
+  - Significance: Caused by ruptures of microaneurysms or congested capillaries within the compact retinal stroma.
+- Flame-Shaped Hemorrhages:
+  - Appearance: Linear, striated, feathered-edged red hemorrhages located in the superficial nerve fiber layer (NFL).
+  - Significance: Blood tracks along horizontal axons of retinal ganglion cells, frequently seen in co-existing systemic hypertension or severe capillary breakdown.
+
+## 3. Hard Exudates (Lipid Deposits)
+- Appearance: Waxy, yellowish-white, highly refractile deposits with sharp, distinct borders. Frequently arrange in circular (circinate) rings or stellar patterns radiating toward the fovea (macular star).
+- Pathophysiology: Lipoproteins, cholesterol, and lipid-rich serous fluid that precipitate within the outer plexiform layer following chronic breakdown of the blood-retinal barrier (BRB).
+- Clinical Importance: Markers of active vascular leakage. When located within 500 microns of the foveal center or associated with retinal thickening, they denote clinically significant macular edema (CSME).
+
+## 4. Cotton Wool Spots (Soft Exudates)
+- Appearance: Feathery, fluffy, grayish-white patches with ill-defined borders located superficially in the nerve fiber layer.
+- Pathophysiology: Micro-infarctions of precapillary terminal arterioles supplying the nerve fiber layer. Hypoxia causes local axoplasmic transport stasis, leading to accumulation of swollen axon organelles (cytoid bodies).
+- Clinical Importance: Direct indicator of localized arteriolar ischemia and non-perfusion, transitioning the retina toward pre-proliferative severity.
+
+## 5. Venous Caliber Changes and Beading
+- Appearance: Irregular caliber oscillations of retinal veins with focal constrictions and dilatations, resembling a string of sausages; also includes venous loops and reduplication.
+- Significance: Strongly correlates with widespread retinal capillary bed non-perfusion. A core component of the ICDR 4-2-1 Rule for diagnosing severe NPDR.
+
+## 6. Intraretinal Microvascular Abnormalities (IRMA)
+- Appearance: Tortuous, dilated, hyper-branched vascular segments located intraretinally, often adjacent to areas of capillary closure.
+- Pathophysiology: Shunt vessels connecting arterioles to venules or sluggish intraretinal neovasculogenesis attempting to bypass non-perfused capillary beds. Unlike true neovascularization, IRMA does not cross the internal limiting membrane and does not leak massively on angiography.
+
+## 7. Neovascularization and Vitreous Hemorrhage
+- Neovascularization of Disc (NVD) / Elsewhere (NVE): Fragile, disorganized new blood vessels sprouting across the internal limiting membrane into the vitreoretinal interface in response to elevated vascular endothelial growth factor (VEGF).
+- Vitreous / Preretinal Hemorrhage: Caused by traction on fragile new vessels by vitreous detachment, obscuring fundus details and causing sudden catastrophic vision drop.

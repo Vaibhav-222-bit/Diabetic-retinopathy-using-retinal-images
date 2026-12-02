@@ -1,0 +1,78 @@
+{
+  "RMT-T (deployed)": {
+    "accuracy": 0.7203274215552524,
+    "balanced_accuracy": 0.5634335136618811,
+    "macro_f1": 0.5402249728935087,
+    "quadratic_weighted_kappa": 0.7562419257369577
+  },
+  "RMT-B (experiment)": {
+    "accuracy": 0.7175989085948158,
+    "balanced_accuracy": 0.5482442341831515,
+    "macro_f1": 0.538336435430011,
+    "quadratic_weighted_kappa": 0.7375093907194548
+  },
+  "EfficientNet-B0": {
+    "accuracy": 0.8403819918144612,
+    "balanced_accuracy": 0.6906689203261343,
+    "macro_f1": 0.6974497483388363,
+    "quadratic_weighted_kappa": 0.8903175606329735
+  },
+  "ResNet-18 + FCH/GLCM/LBP + FFNN": {
+    "accuracy": 0.7871759891,
+    "balanced_accuracy": 0.6396417185,
+    "macro_f1": 0.6320304962,
+    "quadratic_weighted_kappa": 0.8491006797,
+    "epoch": 9
+  },
+  "Swin-Tiny (from scratch)": {
+    "accuracy": 0.6493860845839018,
+    "balanced_accuracy": 0.34934072022160667,
+    "macro_f1": 0.2928028808562226,
+    "quadratic_weighted_kappa": 0.6220446714358175,
+    "recalls": [
+      0.786704,
+      0.0,
+      0.96,
+      0.0,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        284,
+        0,
+        77,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        64,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        192,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        39,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        55,
+        0,
+        0
+      ]
+    ],
+    "epoch": 19
+  }
+}
